@@ -1,0 +1,9 @@
+{
+  "name": "Pendaftaran",
+  "alias": "pendaftaran",
+  "description": "HMVC module",
+  "keywords": [],
+  "priority": 0,
+  "providers": [],
+  "files": []
+}

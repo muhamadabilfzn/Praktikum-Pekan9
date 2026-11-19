@@ -1,0 +1,8 @@
+{
+  "name": "praktikum/usermanagement",
+  "autoload": {
+    "psr-4": {
+      "Modules\\UserManagement\\": "app/"
+    }
+  }
+}

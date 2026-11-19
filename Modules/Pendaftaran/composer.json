@@ -1,0 +1,8 @@
+{
+  "name": "praktikum/pendaftaran",
+  "autoload": {
+    "psr-4": {
+      "Modules\\Pendaftaran\\": "app/"
+    }
+  }
+}
